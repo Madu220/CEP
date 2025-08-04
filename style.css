@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(180, 138, 235);
+}
+
+label {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   font-size: 25px;
+   color: rgb(159, 19, 214);
+}
+
+h1 {
+    font-family: cursive;
+    color: rgb(159, 19, 214); 
+    font-size: 50px;
+
+}
+
+input {
+    height: 30px;
+    width: 250px;
+    border: none;
+    border-radius: 30px;
+}
+
+button {
+    height: 30px;
+    width: 200px;
+    background-color:rgb(159, 19, 214);
+    color: aliceblue;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50px;
+
+}
+
+button:hover {
+    background-color: aliceblue;
+    color:rgb(159, 19, 214);
+}
+
+div {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #bf9de7;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
